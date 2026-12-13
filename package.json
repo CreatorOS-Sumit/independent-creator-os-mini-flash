@@ -1,0 +1,23 @@
+{
+  "name": "independent-creator-os-mini-flash",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A tiny, local-first workspace and content workflow for independent creators.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test",
+    "check": "node --check src/cli.mjs && node --check src/database.mjs && node --check src/creator-os.mjs && node --check tests/creator-os.test.mjs"
+  },
+  "keywords": [
+    "creator-tools",
+    "content-workflow",
+    "local-first",
+    "sqlite",
+    "instagram"
+  ],
+  "license": "MIT"
+}
